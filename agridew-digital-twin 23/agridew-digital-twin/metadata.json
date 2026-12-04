@@ -1,0 +1,8 @@
+{
+  "name": "AgriDew Digital Twin",
+  "description": "Solar-powered atmospheric water harvesting and smart irrigation digital twin with soil intelligence, crop advisory, and ESP32 integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

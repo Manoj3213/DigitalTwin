@@ -1,0 +1,1549 @@
+# MASTER PROMPT: COMPLETE APPLICATION REDEVELOPMENT
+## SOLAR-POWERED ATMOSPHERIC WATER HARVESTING & SMART IRRIGATION WITH AI-POWERED AGRICULTURE AND AN INTERACTIVE DIGITAL TWIN
+
+---
+
+# ROLE AND RESPONSIBILITY
+
+Act as a senior software architect, full-stack developer, 3D simulation engineer, IoT engineer, machine learning engineer, agricultural technology specialist and professional UI/UX designer.
+
+I am providing you with the complete source code of my existing project:
+
+**Solar-Powered Atmospheric Water Harvesting and Smart Irrigation Digital Twin.**
+
+Your responsibility is to understand the existing application and redevelop it into a substantially more advanced, realistic, intelligent, sustainable and farmer-friendly agricultural technology platform.
+
+This is not a simple dashboard redesign.
+
+I want a complete application with:
+- An advanced interactive 3D Digital Twin.
+- Realistic water harvesting and irrigation simulations.
+- Environmental condition manipulation.
+- Soil image recognition using a genuine ML model.
+- Soil condition simulation.
+- AI-powered crop and irrigation recommendations.
+- Renewable energy management.
+- Water sustainability analytics.
+- Actual ESP32 hardware integration.
+- An intuitive farmer-friendly interface.
+- An advanced expert mode for project demonstrations.
+
+**Most important design principle:**
+
+The application must be technically advanced internally but extremely easy to understand and operate externally.
+
+A farmer should be able to operate it without engineering or computer science knowledge.
+
+---
+
+# PART 1 – UNDERSTAND THE EXISTING PROJECT BEFORE REDEVELOPING
+
+First, thoroughly inspect the uploaded source code.
+
+The existing project already contains the following architecture and functionality.
+
+### Existing frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Three.js
+- React Three Fiber
+- Drei
+- Chart.js
+- React Router
+
+### Existing backend
+- Python
+- Flask
+- REST APIs
+- Scikit-learn
+- Joblib
+
+### Existing database and communication
+- Firebase
+- HTTP
+- MQTT
+- ESP32
+
+### Existing hardware
+- ESP32 controller.
+- DHT22 temperature and humidity sensor.
+- Capacitive soil moisture sensor.
+- HC-SR04 ultrasonic tank-level sensor.
+- Solar panel voltage monitoring.
+- Battery voltage monitoring.
+- Water flow / harvesting pulse sensor.
+- Irrigation pump relay.
+- Peltier condenser relay.
+
+### Existing AI models
+- Random Forest atmospheric water yield prediction.
+- Gradient Boosting soil moisture forecasting.
+
+### Existing functionality
+- Live sensor monitoring.
+- Historical sensor readings.
+- Simulation mode.
+- Hardware mode.
+- Automatic irrigation.
+- Manual irrigation.
+- Pump safety interlocks.
+- Alerts and notifications.
+- Water generation predictions.
+- Soil moisture forecasting.
+- Analytics and settings.
+- Existing 3D installation.
+
+Inspect the actual implementation rather than assuming that every listed feature is fully functional.
+
+### Preservation requirements
+
+1. Preserve working functionality.
+2. Preserve the existing Flask API wherever possible.
+3. Preserve ESP32 HTTP and MQTT communication.
+4. Preserve Firebase integration.
+5. Preserve hardware and simulation modes.
+6. Preserve automatic and manual irrigation.
+7. Preserve existing safety mechanisms.
+8. Improve existing ML models rather than unnecessarily replacing them.
+9. Maintain backward compatibility with existing sensor fields.
+10. Avoid creating duplicate implementations of existing features.
+
+If architectural changes are required, explain and implement them carefully.
+
+Do not remove existing working features merely to make development easier.
+
+---
+
+# PART 2 – PROJECT PURPOSE AND SYSTEM WORKFLOW
+
+The project addresses agricultural water scarcity, unreliable electricity and inefficient irrigation.
+
+The complete system should demonstrate the following workflow:
+
+1. Solar panels generate electrical energy.
+2. Electrical energy powers the atmospheric water harvesting system.
+3. Atmospheric air enters the condenser.
+4. Cooling surfaces reduce the air temperature below its dew point.
+5. Water vapour condenses into liquid droplets.
+6. Water droplets collect in a tray.
+7. Collected water travels through drainage pipes.
+8. Water enters a storage tanker.
+9. A tank-level sensor monitors the available water.
+10. An intelligent irrigation controller determines when irrigation is required.
+11. A pump distributes stored water to agricultural crops.
+12. Soil moisture sensors monitor the effect of irrigation.
+13. AI models forecast water production and irrigation requirements.
+14. Soil intelligence helps identify suitable crops and irrigation methods.
+15. The Digital Twin represents the physical installation and its operating conditions.
+
+All these components must operate as one connected system.
+
+---
+
+# PART 3 – FARMER-FIRST USER EXPERIENCE
+
+THIS REQUIREMENT IS AS IMPORTANT AS THE TECHNICAL FEATURES.
+
+The primary users are farmers.
+
+Do not create an interface that looks like complicated industrial monitoring software.
+
+Design a professional, visually attractive, simple and intuitive agricultural application.
+
+## 3.1 Icon-first navigation
+
+Use clear, consistent icons for all major navigation items, controls, system components, environmental parameters and actions.
+
+Use Lucide icons or suitable SVG illustrations.
+
+Examples:
+
+- Dashboard – Home icon.
+- My Farm – Sprout icon.
+- Soil Analysis – Layers or Scan icon.
+- Water Management – Droplet icon.
+- Weather – Cloud and Sun icon.
+- Solar Energy – Sun icon.
+- Water Tank – Cylinder or Container icon.
+- Condenser – Snowflake icon.
+- Irrigation – Sprinkler icon.
+- AI Recommendations – Brain icon.
+- Reports – Chart icon.
+- Notifications – Bell icon.
+- Settings – Gear icon.
+
+Use intuitive agricultural illustrations where appropriate.
+
+Do not depend entirely on emojis.
+
+Every major action should have both an icon and a readable text label.
+
+## 3.2 Simple terminology
+
+Avoid unnecessary technical language in Farmer Mode.
+
+Use:
+
+| Technical term | Farmer-friendly label |
+|---|---|
+| Relative humidity | Air moisture |
+| Soil moisture percentage | Water in soil |
+| Atmospheric water generation | Water collected from air |
+| Photovoltaic generation | Solar power generated |
+| Battery state of charge | Battery level |
+| Irrigation requirement | Water needed by crops |
+| Condensation rate | Water collected per hour |
+| Soil water retention | How much water soil holds |
+
+Provide additional technical information in expandable details.
+
+## 3.3 Status indicators
+
+Use consistent status indicators:
+
+- Green: Good / Normal.
+- Yellow: Needs attention.
+- Orange: Warning.
+- Red: Critical.
+- Grey: Offline / Unavailable.
+
+Never rely on colour alone. Always include a readable label and an appropriate icon.
+
+## 3.4 Large, understandable information cards
+
+The dashboard should immediately answer:
+
+- How much water is available?
+- How much water has been collected?
+- Do my crops need irrigation?
+- Is the solar system working?
+- What are the environmental conditions?
+- Is the irrigation pump running?
+- Are there any problems?
+- What should I do next?
+
+Use large readable values, simple descriptions and appropriate icons.
+
+## 3.5 Accessibility and localization
+
+Implement:
+
+- Responsive desktop layout.
+- Tablet layout.
+- Mobile-friendly layout.
+- Large touch-friendly buttons.
+- Readable fonts.
+- Good contrast.
+- English language.
+- Telugu language support.
+- Language selector in Settings.
+- Consistent icons throughout the application.
+
+Implement language switching using structured translation files rather than duplicating pages.
+
+---
+
+# PART 4 – TWO APPLICATION MODES
+
+Implement two clearly separated interface modes.
+
+## MODE A: FARMER MODE
+
+This should be the default interface.
+
+Focus on:
+- Simple navigation.
+- Important information.
+- Crop health.
+- Water availability.
+- Irrigation control.
+- Weather information.
+- Soil analysis.
+- AI recommendations.
+- Alerts.
+- Easy-to-understand reports.
+
+Hide complicated engineering controls unless the user opens additional information.
+
+## MODE B: EXPERT / DEMONSTRATION MODE
+
+This mode is intended for project evaluators, researchers and engineers.
+
+Include:
+- Detailed 3D Digital Twin.
+- Engineering cutaway.
+- Component-level inspection.
+- Environmental simulation.
+- Soil parameter manipulation.
+- Detailed sensor readings.
+- ML model information.
+- Prediction results.
+- System architecture information.
+- Technical water and energy calculations.
+- Simulation controls.
+- Performance comparisons.
+
+Allow switching between modes without losing the current system state.
+
+The same underlying data and simulation engine must power both modes.
+
+---
+
+# PART 5 – ADVANCED 3D DIGITAL TWIN
+
+This is the primary visual attraction of the project.
+
+Completely upgrade the existing basic 3D model.
+
+Use Three.js, React Three Fiber and Drei.
+
+The result should resemble a professionally engineered industrial agricultural installation.
+
+## 5.1 Solar energy system
+
+Build:
+- Realistic photovoltaic solar panel.
+- Individual solar cells.
+- Metal support frame.
+- Adjustable panel orientation.
+- Battery storage unit.
+- Charge and discharge visualization.
+- Electrical connection indicators.
+- Energy generation information.
+
+Animate sunlight and energy-flow indicators according to available solar power.
+
+## 5.2 Atmospheric water harvesting unit
+
+Build a detailed condenser containing:
+
+- Industrial outer enclosure.
+- Air intake and exhaust vents.
+- Rotating intake fan.
+- Peltier cooling modules.
+- Metallic cooling fins.
+- Condensation surfaces.
+- Collection tray.
+- Drainage outlet.
+- Temperature sensors.
+- Operating indicators.
+
+Show the air entering the unit, passing over the cooling mechanism and leaving the system.
+
+Show condensation droplets forming on the cooling surfaces when condensation conditions are satisfied.
+
+Droplets should collect in the tray and move towards the drainage pipe.
+
+## 5.3 Water storage tanker
+
+Create a realistic industrial water tank.
+
+Requirements:
+
+- Cylindrical or appropriately engineered tank.
+- Transparent inspection window.
+- Cutaway inspection mode.
+- Visible internal water surface.
+- Dynamic water volume.
+- Water inlet from condenser.
+- Water outlet towards pump.
+- Ultrasonic level sensor.
+- Overflow mechanism.
+- Drainage pipe.
+- Level indicators.
+- Capacity information.
+
+Water should visibly enter the tanker and increase its water level.
+
+When irrigation operates, the water level should decrease according to actual simulated or measured water consumption.
+
+Show:
+- Current volume.
+- Total capacity.
+- Percentage filled.
+- Collection rate.
+- Consumption rate.
+- Water collected today.
+
+## 5.4 Pump and irrigation network
+
+Build:
+
+- Realistic water pump.
+- Motor housing.
+- Animated impeller.
+- Connected inlet and outlet pipes.
+- Distribution pipelines.
+- Drip irrigation lines.
+- Crop-level irrigation outlets.
+
+When the pump is OFF:
+- Pump animation stops.
+- Irrigation flow stops.
+- Water particles stop moving.
+
+When the pump is ON:
+- Pump motor activates.
+- Impeller rotates.
+- Water flows through the pipes.
+- Water reaches crop roots.
+- Soil moisture increases according to the water-balance model.
+
+Respect actual pump safety interlocks.
+
+## 5.5 Agricultural field
+
+Build a realistic agricultural environment containing:
+
+- Soil surface.
+- Different soil layers.
+- Crops.
+- Root systems.
+- Irrigation points.
+- Soil moisture visualization.
+- Crop health visualization.
+
+The field must respond to environmental and soil parameters.
+
+For example:
+- Dry soil should have a visibly drier appearance.
+- Irrigated soil should show increased moisture.
+- Crop appearance should respond gradually to water stress.
+- Different crops should have different growth characteristics.
+
+Do not use exaggerated or instant crop-growth animations.
+
+## 5.6 Advanced camera and inspection features
+
+Provide:
+
+- Full installation view.
+- Top view.
+- Side view.
+- Condenser close-up.
+- Tank inspection view.
+- Pump inspection view.
+- Agricultural field view.
+- Engineering cutaway mode.
+- Component selection.
+- Orbit controls.
+- Zoom.
+- Pan.
+- Reset camera.
+
+Clicking any component should open an information panel with:
+- Component name.
+- Purpose.
+- Current operating status.
+- Sensor readings.
+- Technical specifications.
+- Related alerts.
+
+## 5.7 Animation quality
+
+Use realistic:
+- Lighting.
+- Shadows.
+- PBR materials.
+- Metallic surfaces.
+- Glass materials.
+- Water surface effects.
+- Particle systems.
+- Subtle environmental effects.
+
+Avoid excessive glowing neon elements and unnecessary futuristic decoration.
+
+The model should feel like an actual physical installation.
+
+Optimize geometry, textures and rendering performance.
+
+---
+
+# PART 6 – REAL-TIME WATER HARVESTING SIMULATION
+
+Implement a complete water-collection simulation.
+
+The water-generation process must be connected to the backend values.
+
+The simulation should represent:
+
+Air intake → Cooling → Condensation → Collection tray → Drainage pipe → Storage tanker.
+
+Calculate the dew point using a documented and appropriate formula.
+
+Condensation should only occur when the condenser surface temperature is below the ambient dew point.
+
+The generation model should consider:
+
+- Temperature.
+- Relative humidity.
+- Dew point.
+- Condenser surface temperature.
+- Available power.
+- Peltier cooling performance.
+- Airflow.
+- Condenser efficiency.
+- Tank capacity.
+
+Use physically reasonable assumptions.
+
+Do not claim that simulated performance equals experimentally measured performance.
+
+The following quantities must remain synchronized:
+
+1. Water generated.
+2. Water collected.
+3. Water transferred to tank.
+4. Tank water volume.
+5. Water consumed during irrigation.
+6. Remaining tank capacity.
+
+Implement a water balance:
+
+**Ending storage = Starting storage + Water collected + Other water inputs − Irrigation consumption − Overflow − Other measured losses.**
+
+Ensure that:
+- Tank volume cannot become negative.
+- Tank volume cannot exceed capacity.
+- Collection stops or is diverted when the tank is full.
+- Irrigation cannot consume more water than is available.
+- Water conservation is maintained across simulation steps.
+
+Animate water particles at a rate consistent with the simulated flow.
+
+If a visual flow is illustrative rather than physically scaled, label it as a visualization.
+
+---
+
+# PART 7 – ENVIRONMENTAL CONDITION SIMULATOR
+
+Implement a dedicated Environmental Simulator.
+
+This is a major feature for project evaluation.
+
+The examiner must be able to change environmental conditions while the Digital Twin is running.
+
+## 7.1 Adjustable environmental conditions
+
+Provide interactive sliders and numerical inputs for:
+
+1. Ambient temperature (°C).
+2. Relative humidity (%).
+3. Solar irradiance (W/m²).
+4. Wind speed (m/s).
+5. Rainfall (mm).
+6. Atmospheric pressure (hPa), if supported.
+
+Display an icon, parameter name, current value and unit for every control.
+
+Use intuitive icons:
+
+- Temperature: Thermometer.
+- Air moisture: Droplet.
+- Sunlight: Sun.
+- Wind: Wind.
+- Rainfall: Cloud rain.
+- Pressure: Gauge.
+
+Use clear slider limits and validation.
+
+## 7.2 Environmental presets
+
+Provide scenario cards with illustrations:
+
+- Normal agricultural day.
+- Hot and dry summer.
+- High-humidity morning.
+- Cloudy weather.
+- Heavy rainfall.
+- Drought conditions.
+- Extreme heat.
+- Low solar availability.
+- High humidity with low solar availability.
+- Custom environment.
+
+Every preset must have clearly defined environmental values.
+
+Provide:
+- Apply scenario.
+- Reset conditions.
+- Pause.
+- Resume.
+- Simulation speed.
+- Restore previous scenario.
+
+## 7.3 Environmental response
+
+Changing conditions must update:
+
+- Dew point.
+- Condenser operation.
+- Water generation.
+- Solar power.
+- Battery behaviour.
+- Soil moisture.
+- Evaporation.
+- Crop stress.
+- Irrigation requirements.
+- Crop recommendations.
+- Water availability.
+- Sustainability metrics.
+
+Example:
+
+When the examiner selects Hot and Dry Summer:
+
+- Ambient temperature increases.
+- Humidity decreases.
+- Dew point changes.
+- Condensation conditions change.
+- Atmospheric water collection changes.
+- Soil moisture decreases faster due to evaporation.
+- Irrigation demand increases.
+- Water availability may become limited.
+- The system recommends appropriate crops and water-saving strategies.
+
+Changing conditions should update the 3D Twin and dashboard together.
+
+Important:
+
+Keep simulated environmental inputs separate from actual ESP32 sensor measurements.
+
+Never overwrite real hardware telemetry with hypothetical values.
+
+When Hardware Mode is active, provide a clearly labelled isolated simulation or demonstration mode.
+
+---
+
+# PART 8 – AI SOIL INTELLIGENCE: IMAGE CLASSIFICATION
+
+Implement a genuine Machine Learning image classification system.
+
+The user should be able to upload a photograph of soil and receive a predicted soil category.
+
+This must not be implemented using hardcoded results or a language model pretending to be an image classifier.
+
+## 8.1 Soil image upload
+
+Create a dedicated Soil Analysis page.
+
+Include:
+- Image upload.
+- Drag and drop.
+- Image preview.
+- Replace image.
+- Remove image.
+- Supported image formats.
+- Image preprocessing.
+- Loading status.
+- Classification result.
+
+## 8.2 Initial classification categories
+
+Classify:
+
+1. Sandy soil.
+2. Clay soil.
+3. Loamy soil.
+4. Silty soil.
+5. Peaty soil.
+6. Chalky soil.
+
+## 8.3 ML architecture
+
+Use an appropriate transfer-learning model such as:
+
+- MobileNetV3.
+- EfficientNet.
+- Another lightweight and suitable image classifier.
+
+Use a properly labelled soil-image dataset.
+
+Implement:
+- Training pipeline.
+- Image resizing.
+- Normalization.
+- Data augmentation.
+- Training/validation/testing splits.
+- Prevention of data leakage.
+- Model evaluation.
+- Model saving.
+- Model loading.
+- Prediction API.
+
+Display:
+- Predicted class.
+- Top-three predictions.
+- Confidence percentages.
+- Classification uncertainty.
+- Model information.
+
+Evaluate using:
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Confusion matrix.
+
+Never invent evaluation results or claim an accuracy that has not been measured.
+
+If the training dataset is unavailable, create the complete training pipeline and clearly identify the model as not yet trained. Do not disguise a placeholder as a real trained model.
+
+## 8.4 Soil classification result
+
+For each predicted soil category, provide:
+
+- Soil image.
+- Soil type.
+- Simple explanation.
+- Typical water retention.
+- Typical drainage characteristics.
+- Agricultural suitability.
+- Suggested crops.
+- Suggested irrigation method.
+
+Make it clear that image-based soil classification is an estimate.
+
+A photograph cannot reliably establish exact:
+- Soil moisture.
+- pH.
+- Nitrogen.
+- Phosphorus.
+- Potassium.
+- Salinity.
+- Organic carbon.
+
+These require suitable sensors or laboratory testing.
+
+Allow the user to manually correct the predicted soil category.
+
+Include an uncertainty warning when the image is unsuitable or the model confidence is low.
+
+---
+
+# PART 9 – SOIL CONDITION DIGITAL TWIN SIMULATOR
+
+Connect the soil classification module with the 3D Digital Twin.
+
+This is a key interactive demonstration feature.
+
+## 9.1 Soil type selection
+
+Allow the user to:
+- Upload soil image and apply predicted type.
+- Manually select soil type.
+- Change soil conditions.
+- Reset to original conditions.
+
+## 9.2 Soil parameters
+
+Allow modification of:
+
+- Soil type.
+- Soil moisture percentage.
+- Soil temperature.
+- Soil compaction.
+- Water retention.
+- Infiltration rate.
+- Drainage characteristics.
+
+Clearly distinguish editable simulation parameters from actual measured values.
+
+## 9.3 Soil behaviour
+
+Use configurable soil profiles.
+
+Initial qualitative characteristics:
+
+**Sandy soil**
+- Fast infiltration.
+- Fast drainage.
+- Low water retention.
+- Generally requires smaller, more frequent irrigation cycles.
+
+**Clay soil**
+- Slow infiltration.
+- High water retention.
+- Greater waterlogging risk.
+- Requires careful irrigation scheduling.
+
+**Loamy soil**
+- Balanced infiltration.
+- Balanced water retention.
+- Suitable for a wide range of crops.
+
+**Silty soil**
+- Moderate-to-high water retention.
+- May be susceptible to compaction and erosion.
+
+**Peaty soil**
+- High organic matter.
+- High water retention.
+- Behaviour depends on decomposition and drainage conditions.
+
+**Chalky soil**
+- Often alkaline.
+- Drainage and water retention vary according to depth and structure.
+
+Use configurable parameters instead of hardcoded universal values.
+
+Do not assume all soil samples of one category have identical properties.
+
+## 9.4 Visual response
+
+When soil type or moisture changes:
+
+- Update soil appearance.
+- Update soil cross-section.
+- Update water infiltration visualization.
+- Update root-zone moisture.
+- Update crop suitability.
+- Update irrigation recommendations.
+- Update moisture-loss behaviour.
+
+For example:
+
+Changing the soil from loamy to sandy should demonstrate:
+- A changed soil texture.
+- Faster water movement.
+- Lower simulated retention.
+- Faster moisture reduction.
+- Different irrigation scheduling.
+- Updated crop recommendations.
+
+Show the water movement through different soil layers.
+
+---
+
+# PART 10 – AI-POWERED CROP INTELLIGENCE
+
+Implement an intelligent crop recommendation module.
+
+Use:
+- Soil category.
+- Soil moisture.
+- Soil pH, if measured or supplied.
+- Temperature.
+- Humidity.
+- Rainfall.
+- Water availability.
+- Seasonal suitability.
+- Crop water requirements.
+
+Recommend crops appropriate to the selected conditions.
+
+Initially support representative agricultural crops such as:
+
+- Paddy.
+- Groundnut.
+- Maize.
+- Millets.
+- Pulses.
+- Cotton.
+- Tomato.
+- Chilli.
+- Sunflower.
+
+Do not recommend crops using soil category alone.
+
+Consider regional climate and seasonal conditions.
+
+Allow the farmer to choose a crop manually.
+
+For each crop, display:
+
+- Crop image.
+- Crop name.
+- Suitable soil.
+- Suitable environmental conditions.
+- Water requirement.
+- Expected growth duration.
+- Irrigation method.
+- Water-stress sensitivity.
+- Recommended planting season.
+
+Clearly label recommendations as advisory rather than guaranteed yield predictions.
+
+## 10.1 Crop growth visualization
+
+In the 3D field, represent different growth stages:
+
+1. Seedling.
+2. Vegetative growth.
+3. Flowering.
+4. Fruiting or grain development.
+5. Maturity.
+
+Allow the examiner to switch between growth stages.
+
+Show how water stress affects the simulated crop condition.
+
+Avoid claiming that the 3D animation predicts actual biological growth.
+
+---
+
+# PART 11 – INTELLIGENT IRRIGATION MANAGEMENT
+
+Implement a smart irrigation management system.
+
+The irrigation decision should consider:
+
+- Current soil moisture.
+- Selected crop.
+- Crop-specific moisture target.
+- Soil type.
+- Soil infiltration characteristics.
+- Soil water retention.
+- Environmental temperature.
+- Evaporation.
+- Water available in the tank.
+- Pump flow rate.
+- Energy availability.
+
+Provide:
+
+1. Automatic irrigation.
+2. Manual irrigation.
+3. Scheduled irrigation.
+4. Irrigation recommendations.
+5. Irrigation history.
+6. Water consumption analytics.
+
+Show:
+- Current soil moisture.
+- Recommended moisture range.
+- Water needed.
+- Estimated pump runtime.
+- Available tank volume.
+- Irrigation status.
+
+Provide farmer-friendly actions:
+
+- Start Irrigation.
+- Stop Irrigation.
+- Enable Automatic Mode.
+- Set Irrigation Schedule.
+
+Respect safety interlocks.
+
+Never allow the interface to bypass backend safety checks.
+
+For hardware operation, show the requested pump state separately from the confirmed hardware state.
+
+---
+
+# PART 12 – RENEWABLE ENERGY MANAGEMENT
+
+Implement an energy monitoring module.
+
+Show:
+
+- Solar power generated.
+- Battery charge level.
+- Energy consumed by condenser.
+- Energy consumed by pump.
+- Energy used by controller.
+- Estimated available energy.
+- Energy generation history.
+- Energy consumption history.
+
+The examiner should be able to observe how solar intensity changes energy generation.
+
+Implement sensible power prioritization and low-battery warnings.
+
+Do not claim energy independence without supporting measurements.
+
+---
+
+# PART 13 – SUSTAINABILITY AND WATER MANAGEMENT
+
+Implement a dedicated sustainability module.
+
+## 13.1 Water balance
+
+Track:
+
+- Water collected from atmosphere.
+- Rainwater collected, if enabled.
+- Initial tank volume.
+- Water used for irrigation.
+- Water lost through overflow.
+- Other measured or estimated losses.
+- Remaining water.
+
+All quantities must reconcile.
+
+## 13.2 Water efficiency
+
+Display:
+
+- Total water harvested.
+- Total water used.
+- Water available.
+- Water demand.
+- Water-use efficiency.
+- Percentage of irrigation demand supplied by harvested water.
+
+## 13.3 Energy sustainability
+
+Display:
+
+- Solar energy generated.
+- Electrical energy consumed.
+- Energy used per litre of water harvested.
+- Battery performance.
+- Renewable energy contribution.
+
+## 13.4 Sustainability scorecard
+
+Create a simple visual scorecard with:
+- Water availability.
+- Water efficiency.
+- Energy efficiency.
+- Irrigation efficiency.
+- Crop condition.
+- Overall system status.
+
+If an overall score is implemented, document its calculation and do not present it as a certified sustainability standard.
+
+## 13.5 Additional sustainable features
+
+Include optional modules for:
+
+- Rainwater harvesting.
+- Leak detection.
+- Water-quality monitoring.
+- Maintenance reminders.
+- Crop rotation suggestions.
+- Mulching recommendations.
+- Drip irrigation optimization.
+- Water conservation suggestions.
+
+Only display water-quality measurements when actual sensors or manually entered laboratory results are available.
+
+For leak detection, compare measured input and output flow where the necessary sensors exist. Otherwise provide an explicitly simulated demonstration.
+
+---
+
+# PART 14 – ANALYTICS AND HISTORICAL MONITORING
+
+Improve the existing analytics system.
+
+Create readable charts for:
+
+- Temperature history.
+- Humidity history.
+- Dew-point history.
+- Water harvested over time.
+- Tank volume history.
+- Soil moisture history.
+- Solar energy generation.
+- Battery performance.
+- Irrigation events.
+- Water consumption.
+
+Provide time filters:
+- Today.
+- Last 7 days.
+- Last 30 days.
+- Custom date range.
+
+Use clear labels, units, legends and helpful explanations.
+
+Provide report export in PDF or CSV where appropriate.
+
+Distinguish historical hardware readings from simulation data.
+
+---
+
+# PART 15 – ALERTS AND MAINTENANCE
+
+Create intelligent notifications.
+
+Examples:
+
+- Low tank water.
+- Critical soil moisture.
+- Low battery.
+- Low solar generation.
+- Condenser inactive.
+- Tank full.
+- Pump operating abnormally.
+- Hardware offline.
+- Sensor unavailable.
+- Possible water leakage.
+- Maintenance required.
+
+Every alert should include:
+
+- Clear icon.
+- Severity.
+- Short explanation.
+- Suggested action.
+- Timestamp.
+- Acknowledgement option.
+
+Avoid generating repeated duplicate alerts.
+
+---
+
+# PART 16 – APPLICATION NAVIGATION AND PAGE STRUCTURE
+
+Organize the application into the following primary sections.
+
+## 1. Overview Dashboard
+Farmer-friendly system summary.
+
+## 2. My Farm
+Crop information, field status and growth stages.
+
+## 3. 3D Digital Twin
+Complete installation and engineering inspection.
+
+## 4. Environment Simulator
+Environmental conditions and scenarios.
+
+## 5. AI Soil Intelligence
+Image upload and soil classification.
+
+## 6. Smart Irrigation
+Automatic, manual and scheduled irrigation.
+
+## 7. Crop Recommendations
+Crop suitability and agricultural guidance.
+
+## 8. Water and Energy Management
+Water balance and renewable energy.
+
+## 9. Analytics and Sustainability
+Performance, history and reports.
+
+## 10. Hardware and Settings
+ESP32, sensors, integrations, calibration and configuration.
+
+Use a clean sidebar or mobile navigation system.
+
+Use consistent icons and concise labels.
+
+Do not overcrowd the dashboard with every available parameter.
+
+---
+
+# PART 17 – BACKEND AND DATA ARCHITECTURE
+
+Retain Flask as the main application backend unless there is a compelling technical reason to change it.
+
+Organize the backend into separate modules:
+
+- Sensor ingestion.
+- Digital Twin simulation.
+- Environmental simulation.
+- Water balance.
+- Soil classification.
+- Soil condition modelling.
+- Crop recommendations.
+- Irrigation intelligence.
+- Energy management.
+- Analytics.
+- Alerts.
+- Firebase services.
+
+Use clear API contracts.
+
+Suggested additional API endpoints:
+
+Environmental simulation:
+- GET /api/environment
+- POST /api/environment/update
+- POST /api/environment/scenario
+- POST /api/environment/reset
+
+Soil intelligence:
+- POST /api/soil/classify
+- GET /api/soil/classes
+- GET /api/soil/model-info
+
+Soil simulation:
+- GET /api/soil/simulation
+- POST /api/soil/simulation/update
+- POST /api/soil/simulation/reset
+
+Crop intelligence:
+- POST /api/crops/recommend
+- GET /api/crops
+- POST /api/crops/select
+
+Water management:
+- GET /api/water/balance
+- GET /api/water/history
+
+Energy management:
+- GET /api/energy/summary
+- GET /api/energy/history
+
+Digital Twin:
+- GET /api/twin/state
+- POST /api/twin/simulation/control
+
+These are proposed endpoints. Reuse existing routes when equivalent functionality already exists.
+
+Validate every request.
+
+Use suitable error handling.
+
+Keep simulation state synchronized.
+
+Use timestamps and data-source identifiers.
+
+Do not expose Firebase credentials or API keys in frontend code.
+
+---
+
+# PART 18 – REAL HARDWARE AND SIMULATION SEPARATION
+
+This is a critical requirement.
+
+Support three clearly differentiated contexts:
+
+1. Hardware Mode.
+2. Virtual Simulation Mode.
+3. Expert Demonstration Mode.
+
+Hardware Mode:
+- Read actual ESP32 telemetry.
+- Display real sensor readings.
+- Show hardware connection status.
+- Do not fabricate values when hardware is disconnected.
+- Preserve existing pump safety interlocks.
+
+Virtual Simulation Mode:
+- Generate controlled virtual readings.
+- Use the environmental and soil simulation models.
+- Clearly label all data as simulated.
+
+Expert Demonstration Mode:
+- Allow evaluators to manipulate conditions.
+- Allow comparison of scenarios.
+- Do not overwrite hardware readings.
+- Clearly display that the scene is demonstrating simulated conditions.
+
+Never mix real and simulated values without clear labels.
+
+Provide a visible data-source indicator throughout the application.
+
+---
+
+# PART 19 – DEMONSTRATION MODE FOR PROJECT EVALUATION
+
+Create a dedicated Guided Demonstration Mode.
+
+The purpose is to help an examiner understand the entire system through a structured walkthrough.
+
+Include the following demonstration steps:
+
+### Demonstration 1: Normal operation
+
+Show the complete installation operating under normal environmental conditions.
+
+### Demonstration 2: Atmospheric water generation
+
+Show air intake, condensation, droplets, drainage and tanker filling.
+
+### Demonstration 3: Environmental changes
+
+Change humidity, temperature and solar intensity.
+
+Show how the water-generation system responds.
+
+### Demonstration 4: Soil classification
+
+Upload a soil image.
+
+Display the ML classification and recommendations.
+
+### Demonstration 5: Soil comparison
+
+Change from loamy soil to sandy soil.
+
+Show the difference in infiltration, moisture retention and irrigation requirements.
+
+### Demonstration 6: Crop selection
+
+Select a different crop.
+
+Show how irrigation recommendations change.
+
+### Demonstration 7: Smart irrigation
+
+Activate automatic or manual irrigation.
+
+Show pump operation, water distribution and changing soil moisture.
+
+### Demonstration 8: Sustainability
+
+Show water balance, solar energy and efficiency metrics.
+
+Provide:
+- Next step.
+- Previous step.
+- Restart demonstration.
+- Exit demonstration.
+
+Include short explanations for every demonstration.
+
+The guided mode must be interactive rather than merely a prerecorded animation.
+
+---
+
+# PART 20 – VISUAL DESIGN SYSTEM
+
+Use a premium agricultural technology design.
+
+The interface should combine:
+- Natural agricultural colours.
+- Clean professional layouts.
+- Modern cards.
+- High-quality icons.
+- Realistic illustrations.
+- Clear typography.
+- Smooth transitions.
+
+Suggested palette:
+- Deep forest green.
+- Leaf green.
+- Warm off-white.
+- Earth brown.
+- Water blue.
+- Neutral grey.
+
+Avoid excessive gradients, neon colours, unnecessary animations and complicated visual effects.
+
+Use dark mode optionally for Expert Mode, but keep Farmer Mode comfortable and readable.
+
+The 3D environment should look realistic rather than cartoonish.
+
+Use a consistent design system for:
+- Buttons.
+- Cards.
+- Navigation.
+- Icons.
+- Charts.
+- Status labels.
+- Modals.
+- Tooltips.
+- Sliders.
+
+---
+
+# PART 21 – SECURITY, PERFORMANCE AND RELIABILITY
+
+Implement:
+
+- Input validation.
+- API error handling.
+- Safe file uploads.
+- Image file size restrictions.
+- Supported file-type validation.
+- Secure configuration.
+- Environment variables.
+- Proper CORS configuration.
+- Firebase security considerations.
+- Backend authorization for hardware controls.
+- Sensor timeout handling.
+- Offline indicators.
+- Loading states.
+- Empty states.
+- Responsive rendering.
+- Efficient 3D scene updates.
+
+Do not expose secret keys in source code.
+
+Avoid unnecessary API calls.
+
+Avoid rerendering the complete 3D scene on every small sensor update.
+
+Use optimized animation loops.
+
+Make sure the application can run on a normal student development laptop.
+
+---
+
+# PART 22 – TESTING AND VALIDATION
+
+Do not consider the project complete simply because the UI renders.
+
+Test:
+
+1. Frontend production build.
+2. Backend startup.
+3. API communication.
+4. Firebase connectivity.
+5. ESP32 data ingestion.
+6. Simulation mode.
+7. Environmental scenario switching.
+8. Soil image upload.
+9. ML inference.
+10. Soil parameter updates.
+11. Crop recommendation.
+12. Tank water balance.
+13. Pump operation.
+14. Safety interlocks.
+15. 3D animations.
+16. Historical charts.
+17. Mobile responsiveness.
+
+Add unit tests for important simulation calculations.
+
+Add integration tests for critical APIs.
+
+Check that the tank never has negative water volume or exceeds its capacity.
+
+Check that condensation respects the dew-point condition.
+
+Check that the soil and environmental simulations produce consistent outputs.
+
+Check that the 3D visual state matches the underlying data.
+
+Clearly report any features that remain unimplemented or untested.
+
+Never claim successful hardware testing if actual hardware was not available.
+
+---
+
+# PART 23 – DEVELOPMENT EXECUTION INSTRUCTIONS
+
+Do not simply return a project proposal or a static design.
+
+Actually develop the application using the uploaded source code.
+
+Follow this sequence:
+
+### Stage 1 – Source inspection
+- Inspect all files.
+- Understand the current architecture.
+- Identify existing working features.
+- Identify bugs and limitations.
+- Create a redevelopment plan.
+
+### Stage 2 – Architecture and design
+- Establish the new navigation structure.
+- Establish Farmer Mode and Expert Mode.
+- Define the shared data model.
+- Define simulation data flow.
+- Define API contracts.
+
+### Stage 3 – Core application redevelopment
+- Upgrade frontend.
+- Upgrade backend.
+- Improve dashboard.
+- Implement farmer-friendly navigation.
+- Preserve existing integrations.
+
+### Stage 4 – 3D Digital Twin
+- Rebuild the scene.
+- Implement detailed equipment.
+- Implement water animations.
+- Implement engineering inspection.
+- Synchronize the 3D model with backend data.
+
+### Stage 5 – Environmental and soil simulations
+- Implement environmental controls.
+- Implement scenario presets.
+- Implement soil parameters.
+- Implement synchronized visual responses.
+
+### Stage 6 – Machine Learning
+- Implement soil image classification.
+- Create the training pipeline.
+- Implement inference.
+- Implement crop recommendations.
+- Integrate results with the Digital Twin.
+
+### Stage 7 – Sustainability and analytics
+- Implement water balance.
+- Implement energy analytics.
+- Implement sustainability scorecard.
+- Implement reports and historical charts.
+
+### Stage 8 – Final validation
+- Run frontend build.
+- Run backend tests.
+- Fix errors.
+- Validate API communication.
+- Validate simulation calculations.
+- Check responsive layouts.
+- Provide final setup instructions.
+
+Do not stop after generating the homepage.
+
+Do not replace the complete application with a collection of static mockup pages.
+
+All major features must have functional interactions and connected application logic.
+
+If a feature depends on unavailable hardware, credentials or training data, implement the necessary architecture and clearly identify what is needed to activate it.
+
+---
+
+# PART 24 – EXPECTED FINAL DELIVERABLES
+
+At the end of redevelopment, provide:
+
+1. Complete updated source code.
+2. Updated frontend.
+3. Updated backend.
+4. Advanced 3D Digital Twin.
+5. Environmental simulator.
+6. Soil classification ML module.
+7. Soil condition simulator.
+8. Crop recommendation module.
+9. Water management module.
+10. Energy management module.
+11. Sustainability analytics.
+12. ESP32 integration.
+13. Updated API documentation.
+14. Database schema changes, if any.
+15. ML training instructions.
+16. ML model evaluation report.
+17. Environment configuration template.
+18. Installation instructions.
+19. Local development instructions.
+20. Deployment instructions.
+21. Testing report.
+22. List of hardware requirements.
+23. List of features requiring physical sensors or additional hardware.
+
+Provide a clear folder structure and avoid unnecessary duplicate files.
+
+Make sure the project can be downloaded, extracted, installed and run using the documented instructions.
+
+---
+
+# FINAL QUALITY EXPECTATION
+
+The finished application should combine three qualities:
+
+**1. Farmer-friendly simplicity**
+
+A farmer should easily understand the available water, crop conditions, irrigation requirements and recommended actions using clear icons and simple language.
+
+**2. Engineering-level realism**
+
+The 3D Digital Twin should accurately represent the physical installation, water generation, tanker filling, energy system and irrigation process.
+
+**3. Intelligent sustainability**
+
+The application should demonstrate how soil intelligence, environmental awareness, renewable energy and efficient irrigation can work together to reduce agricultural water and energy waste.
+
+The most important demonstration should be:
+
+An evaluator changes the environment, observes the condenser's water production changing, watches the tanker fill, uploads a soil photograph, receives a soil classification, changes the soil conditions in the Digital Twin, selects a crop and observes the irrigation strategy adapting accordingly.
+
+This should all happen within one connected application.
+
+**Build a technically credible, visually impressive, farmer-friendly and genuinely interactive Smart Agriculture Digital Twin.**
+
+Do not sacrifice scientific accuracy for visual effects or simplicity for unnecessary technical complexity.
+
+Start by inspecting the uploaded source code, then implement the redevelopment systematically.
